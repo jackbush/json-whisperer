@@ -10,7 +10,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Current State
 
-Fully implemented. All 10 tasks complete, 30/30 tests passing, build clean. Deploys to `https://jackbush.github.io/json-whisperer/`.
+Fully implemented. 30/30 tests passing, build clean. Deploys to `https://jackbush.github.io/json-whisperer/`.
 
 ## Commands
 
