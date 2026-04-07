@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JSON Whisperer</title>
+  </head>
+  <body>
+    <header id="top-bar">
+      <div class="top-bar-inner">
+        <span class="top-bar-bracket">›</span>
+        <h1>JSON Whisperer</h1>
+        <span class="top-bar-tagline">// your data never leaves this browser</span>
+      </div>
+    </header>
+
+    <main id="editor-container"></main>
+
+    <footer id="bottom-bar">
+      <div class="bottom-bar-inner">
+        <div id="status-left">
+          <span id="status-badge" class="badge badge--empty">[ empty ]</span>
+          <span id="status-count" class="status-count"></span>
+        </div>
+        <div id="status-right">
+          <span id="fix-message" class="fix-message"></span>
+          <button id="fix-btn" class="fix-btn" type="button" aria-label="Automatically fix issues" hidden>
+            ✦ fix
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <div id="error-tooltip" class="error-tooltip" role="tooltip" aria-hidden="true"></div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

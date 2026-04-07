@@ -7,15 +7,20 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 **Jason** (JSON Whisperer) is a client-side JSON validator. Privacy-first — all processing in the browser, no backend, no external APIs. Deploys to GitHub Pages.
 
 - `readme.md` — Product requirements, UX spec, and design direction
-- `tasks/todo.md` — Build plan with stack decisions, architecture, and task breakdown
 
 ## Current State
 
-Pre-implementation. The project has a PRD and a detailed build plan but no code yet. Stack is decided: Vite + vanilla TypeScript + CodeMirror 6 + `jsonc-parser` + Vitest. No `package.json` exists yet — Task 1 (scaffolding) is the starting point.
+Fully implemented. All 10 tasks complete, 30/30 tests passing, build clean. Deploys to `https://jackbush.github.io/json-whisperer/`.
 
 ## Commands
 
-> Update this section once the project is scaffolded (Task 1).
+```
+npm run dev      # local dev server (Vite)
+npm run build    # tsc type check + production build → dist/
+npm test         # Vitest unit tests (run once)
+npm run test:watch  # Vitest in watch mode
+npm run preview  # serve dist/ locally
+```
 
 ## Key Behaviors to Preserve
 
@@ -30,4 +35,4 @@ Pre-implementation. The project has a PRD and a detailed build plan but no code 
 
 ## Deployment
 
-GitHub Pages via GitHub Actions workflow. Static files only.
+GitHub Pages (`json-whisperer` repo) via GitHub Actions workflow. `vite.config.ts` base is set to `/json-whisperer/`. Static files only — `dist/` output.
