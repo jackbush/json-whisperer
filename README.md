@@ -1,4 +1,4 @@
-# JSON validator
+# JSON Whisperer
 We're making a tool to validate JSON objects. It's simple, privacy-first, and nothing leaves the user browser.
 
 ## Page structure
@@ -21,3 +21,8 @@ We're making a tool to validate JSON objects. It's simple, privacy-first, and no
 - Should have tests to check key functionality
 - Should be deployable via github pages workflow
 - Should be privacy-first, with no data leaving the user's browser (to back-end or external APIs)
+
+## Future additions
+- Copy result to clipboard button
+- Clear editor button
+- Prettify/format JSON button
