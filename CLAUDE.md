@@ -4,13 +4,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**Jason** (JSON Whisperer) is a client-side JSON validator. Privacy-first — all processing in the browser, no backend, no external APIs. Deploys to GitHub Pages.
+**Jason** is a client-side JSON validator. Privacy-first — all processing in the browser, no backend, no external APIs. Deploys to GitHub Pages.
 
 - `readme.md` — Product requirements, UX spec, and design direction
 
 ## Current State
 
-Fully implemented. 30/30 tests passing, build clean. Deploys to `https://jackbush.github.io/json-whisperer/`.
+Fully implemented. 30/30 tests passing, build clean. Deploys to `https://jackbush.github.io/jason/`.
 
 ## Commands
 
@@ -35,4 +35,4 @@ npm run preview  # serve dist/ locally
 
 ## Deployment
 
-GitHub Pages (`json-whisperer` repo) via GitHub Actions workflow. `vite.config.ts` base is set to `/json-whisperer/`. Static files only — `dist/` output.
+GitHub Pages (`jason` repo) via GitHub Actions workflow. `vite.config.ts` base is set to `/jason/`. Static files only — `dist/` output.

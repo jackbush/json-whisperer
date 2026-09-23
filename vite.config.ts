@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  base: '/json-whisperer/',
+  base: '/jason/',
   test: {
     environment: 'node',
   },
