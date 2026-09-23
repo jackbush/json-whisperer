@@ -1,6 +1,6 @@
-# JSON Whisperer
+# Jason
 
-A fast, private JSON validator. Paste JSON, get instant feedback. Nothing leaves your browser.
+Validate and fix JSON objects. Fast, private and just the right level of helpfulness.
 
 ## What it does
 
